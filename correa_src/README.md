@@ -1,7 +1,7 @@
 # Site Correa Metalúrgica
 
 Mesmo motor do site da Só Fachadas, com as cores da logo (azul-marinho e dourado).
-Publicado em https://thiagochio.github.io/sofachadas-site/correa/ (pasta `docs/correa/`).
+Publicado em https://sofachadasmt.com/correa/ (pasta `docs/correa/`).
 
 | Quero mudar... | Arquivo |
 | --- | --- |

@@ -3,7 +3,7 @@
 Landing page da Só Fachadas MT (Cuiabá–MT): fachadas em ACM, letras caixa com LED, totens e estruturas metálicas.
 Objetivo único: levar o visitante a pedir orçamento pelo WhatsApp.
 
-Site estático (HTML + CSS + JS), gerado por um script Python. Roda grátis no GitHub Pages e aceita domínio próprio depois.
+Site estático (HTML + CSS + JS), gerado por um script Python. Publicado grátis no Cloudflare Pages em https://sofachadasmt.com/.
 
 ## Onde mudar cada coisa
 
@@ -29,19 +29,13 @@ Testa 5 tamanhos de tela (360, 390, 414, 768, 1440), movimento reduzido e sem Ja
 rolagem lateral, botão principal acima da dobra no celular, alvos de toque ≥ 44 px, filtros, lightbox (setas, teclado)
 e o formulário abrindo o WhatsApp com nome, serviço e origem (UTM). Prints em `scripts/prints/`.
 
-## Publicar no GitHub Pages (grátis)
+## Publicação (Cloudflare Pages)
 
-1. No GitHub Desktop: **File → Add local repository** → esta pasta → **create a repository** →
-   **Publish repository** com o nome `sofachadas` e **"Keep this code private" desmarcado**.
-2. No site do GitHub, no repositório: **Settings → Pages → Build and deployment →
-   Source: Deploy from a branch → Branch: `main` / pasta `/docs` → Save**.
-3. Em 1–2 minutos o site fica no ar em `https://thiagochio.github.io/sofachadas-site/`.
-
-## Domínio próprio (quando o Ju comprar)
-
-1. Em `src/empresa.py`, troque `site_url` para `https://www.sofachadasmt.com.br/` e rode `python build.py`.
-2. No GitHub: **Settings → Pages → Custom domain** → `www.sofachadasmt.com.br`.
-3. No registro do domínio (Registro.br): crie um registro `CNAME` de `www` apontando para `thiagochio.github.io`.
+- No ar em **https://sofachadasmt.com/** (Correa em **https://sofachadasmt.com/correa/**).
+- Domínio `sofachadasmt.com` registrado no Cloudflare Registrar (renovação automática).
+- Projeto Cloudflare Pages `sofachadas-site`, ligado a este repositório: branch `main`, sem comando de build, saída `docs`.
+- Todo push na `main` publica sozinho em 1–2 minutos. Basta rodar `python build.py` (e `python correa_src/build.py` para a Correa), fazer commit e push.
+- O GitHub Pages foi desligado em 27/11/2026 para não duplicar o site.
 
 ## Pendências antes de anunciar
 
