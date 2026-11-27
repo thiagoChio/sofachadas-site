@@ -14,7 +14,7 @@ class Empresa:
     whatsapp_e164: str = "5565992764410"        # só dígitos, com 55 + DDD
     telefone_exibicao: str = "(65) 99276-4410"
     email: str = "correametalurgica.cuiaba@gmail.com"
-    endereco: str = "Av. Canadá, 800 - Santa Rosa"
+    endereco: str = "Rua Canadá, 800 - Santa Rosa"
     cep: str = "78040-050"
     cidade: str = "Cuiabá"
     estado: str = "MT"
@@ -23,7 +23,7 @@ class Empresa:
     google_avaliacao_url: str = ""               # link de avaliação do Perfil do Google, depois da verificação
     cnpj: str = ""
     horario: str = "Seg a sex, 7h às 18h"
-    site_url: str = "https://thiagochio.github.io/sofachadas-site/correa/"
+    site_url: str = "https://sofachadasmt.com/correa/"
 
     @property
     def whatsapp_url(self) -> str:
